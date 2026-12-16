@@ -4,7 +4,7 @@
     <title>Dev News Brief (test)</title>
     <link>https://kbeaulieu.github.io/dev-news-brief/</link>
     <atom:link href="https://kbeaulieu.github.io/dev-news-brief/feed-test.xml" rel="self" type="application/rss+xml"/>
-    <description>Test feed for manual runs of the Dev News Brief pipeline. Voice by ElevenLabs.</description>
+    <description>Daily spoken digest of developer news: Kotlin, Micronaut, backend architecture, AI in the SDLC and the native web platform. Voice by ElevenLabs.</description>
     <language>en</language>
     <itunes:author>Dev News Brief</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -16,14 +16,14 @@
       <title>Dev News Brief (test)</title>
       <link>https://kbeaulieu.github.io/dev-news-brief/</link>
     </image>
-    <lastBuildDate>Tue, 15 Dec 2026 21:40:00 -0500</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 03:17:14 GMT</lastBuildDate>
     <item>
-      <title>Test episode</title>
-      <description>Placeholder episode used to validate the feed in a podcast client.</description>
-      <pubDate>Tue, 15 Dec 2026 21:40:00 -0500</pubDate>
-      <guid isPermaLink="false">dev-news-brief-test-feed-episode</guid>
-      <enclosure url="https://kbeaulieu.github.io/dev-news-brief/episodes/test-episode.mp3" length="24388" type="audio/mpeg"/>
-      <itunes:duration>6</itunes:duration>
+      <title>Dev News Brief – 2026-12-15</title>
+      <description><![CDATA[<p>Today's stories:</p><ul><li><a href="https://blog.gradle.org/what-gradle-9x-did-for-the-kotlin-dsl">What Gradle 9.x Did for the Kotlin DSL</a> (Gradle Blog)</li><li><a href="https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/">Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)</a> (Simon Willison)</li><li><a href="https://blog.jetbrains.com/kotlin/2026/12/how-kotlin-developers-are-using-ai-today/">How Kotlin developers are using AI today</a> (Kotlin Blog)</li><li><a href="https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/">How GitHub Copilot Fusion can save energy on coding agent tasks</a> (GitHub Blog – AI &amp; ML)</li><li><a href="https://blog.jetbrains.com/blog/2026/12/15/redefining-the-ide-intelligence-delivered-everywhere/">Redefining the IDE: Intelligence, Delivered Everywhere</a> (JetBrains Blog)</li><li><a href="https://www.infoq.com/news/2026/12/azure-devops-copilot/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global">Azure DevOps Integration Arrives in the GitHub Copilot App</a> (InfoQ)</li><li><a href="https://blog.github.com/changelog/2026-12-15-new-secret-scanning-alerts-for-datadog-and-siemens-ga/">Secret scanning adds detectors for Datadog and Siemens</a> (GitHub Changelog)</li><li><a href="https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/">datasette-agent-sandbox-sprites 0.1a0</a> (Simon Willison)</li><li><a href="https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox/">datasette-agent-sandbox 0.1a0</a> (Simon Willison)</li><li><a href="https://blog.github.com/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot/">Kimi K3.1 Pro is now available in GitHub Copilot</a> (GitHub Changelog)</li></ul><p>Voice by ElevenLabs.</p>]]></description>
+      <pubDate>Wed, 16 Dec 2026 03:17:14 GMT</pubDate>
+      <guid isPermaLink="false">dev-news-brief-2026-12-15-2216</guid>
+      <enclosure url="https://kbeaulieu.github.io/dev-news-brief/episodes/dev-news-brief-2026-12-15-2216.mp3" length="730087" type="audio/mpeg"/>
+      <itunes:duration>183</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
