@@ -16,14 +16,14 @@
       <title>Dev News Brief</title>
       <link>https://kbeaulieu.github.io/dev-news-brief/</link>
     </image>
-    <lastBuildDate>Tue, 15 Dec 2026 21:40:00 -0500</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 14:03:38 GMT</lastBuildDate>
     <item>
-      <title>Test episode</title>
-      <description>Placeholder episode used to validate the feed in a podcast client.</description>
-      <pubDate>Tue, 15 Dec 2026 21:40:00 -0500</pubDate>
-      <guid isPermaLink="false">dev-news-brief-test-episode</guid>
-      <enclosure url="https://kbeaulieu.github.io/dev-news-brief/episodes/test-episode.mp3" length="24388" type="audio/mpeg"/>
-      <itunes:duration>6</itunes:duration>
+      <title>Dev News Brief – 2026-12-16</title>
+      <description><![CDATA[<p>Today's stories:</p><ul><li><a href="https://blog.jetbrains.com/kotlin/2026/12/introducing-kotlin-long-term-security-support/">Introducing Kotlin Long-Term Security Support</a> (Kotlin Blog)</li><li><a href="https://www.infoq.com/news/2026/12/jaeger-ai-troubleshooting-otel/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global">Jaeger Previews AI-Assisted Troubleshooting for OpenTelemetry Traces</a> (InfoQ)</li><li><a href="https://www.infoq.com/podcasts/paradigms-matter-ai-writes-code/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global">Podcast: Venkat Subramaniam on Accountability And Why Paradigms Still Matter Even When the AI Writes the Code</a> (InfoQ)</li><li><a href="https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/">Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)</a> (Simon Willison)</li><li><a href="https://blog.jetbrains.com/kotlin/2026/12/how-kotlin-developers-are-using-ai-today/">How Kotlin developers are using AI today</a> (Kotlin Blog)</li><li><a href="https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/">How GitHub Copilot Fusion can save energy on coding agent tasks</a> (GitHub Blog – AI &amp; ML)</li><li><a href="https://blog.github.com/changelog/2026-12-16-code-scanning-automatic-triggers-for-full-repo-ai-scans-public-preview/">Weekly scheduled AI scans for repositories</a> (GitHub Changelog)</li><li><a href="https://www.infoq.com/articles/privacy-aware-mcp-servers-runbook/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global">Article: Building Privacy-Aware MCP Servers: An Engineering Runbook</a> (InfoQ)</li><li><a href="https://www.infoq.com/news/2026/12/aws-assurance-ga/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global">AWS Assurance Automates Audit Evidence Across Accounts and AI Agents</a> (InfoQ)</li><li><a href="https://blog.github.com/changelog/2026-12-15-new-secret-scanning-alerts-for-datadog-and-siemens-ga/">Secret scanning adds detectors for Datadog and Siemens</a> (GitHub Changelog)</li></ul><p>Voice by ElevenLabs.</p>]]></description>
+      <pubDate>Wed, 16 Dec 2026 14:03:38 GMT</pubDate>
+      <guid isPermaLink="false">dev-news-brief-2026-12-16-0902</guid>
+      <enclosure url="https://kbeaulieu.github.io/dev-news-brief/episodes/dev-news-brief-2026-12-16-0902.mp3" length="749209" type="audio/mpeg"/>
+      <itunes:duration>187</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
