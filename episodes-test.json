@@ -1,0 +1,62 @@
+[
+  {
+    "guid": "dev-news-brief-2026-12-15-2216",
+    "title": "Dev News Brief – 2026-12-15",
+    "pubDate": "Wed, 16 Dec 2026 03:17:14 GMT",
+    "file": "dev-news-brief-2026-12-15-2216.mp3",
+    "size": 730087,
+    "duration": 183,
+    "notes": [
+      {
+        "title": "What Gradle 9.x Did for the Kotlin DSL",
+        "link": "https://blog.gradle.org/what-gradle-9x-did-for-the-kotlin-dsl",
+        "source": "Gradle Blog"
+      },
+      {
+        "title": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
+        "link": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/",
+        "source": "Simon Willison"
+      },
+      {
+        "title": "How Kotlin developers are using AI today",
+        "link": "https://blog.jetbrains.com/kotlin/2026/12/how-kotlin-developers-are-using-ai-today/",
+        "source": "Kotlin Blog"
+      },
+      {
+        "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
+        "link": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/",
+        "source": "GitHub Blog – AI & ML"
+      },
+      {
+        "title": "Redefining the IDE: Intelligence, Delivered Everywhere",
+        "link": "https://blog.jetbrains.com/blog/2026/12/15/redefining-the-ide-intelligence-delivered-everywhere/",
+        "source": "JetBrains Blog"
+      },
+      {
+        "title": "Azure DevOps Integration Arrives in the GitHub Copilot App",
+        "link": "https://www.infoq.com/news/2026/12/azure-devops-copilot/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+        "source": "InfoQ"
+      },
+      {
+        "title": "Secret scanning adds detectors for Datadog and Siemens",
+        "link": "https://blog.github.com/changelog/2026-12-15-new-secret-scanning-alerts-for-datadog-and-siemens-ga/",
+        "source": "GitHub Changelog"
+      },
+      {
+        "title": "datasette-agent-sandbox-sprites 0.1a0",
+        "link": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/",
+        "source": "Simon Willison"
+      },
+      {
+        "title": "datasette-agent-sandbox 0.1a0",
+        "link": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox/",
+        "source": "Simon Willison"
+      },
+      {
+        "title": "Kimi K3.1 Pro is now available in GitHub Copilot",
+        "link": "https://blog.github.com/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot/",
+        "source": "GitHub Changelog"
+      }
+    ]
+  }
+]
