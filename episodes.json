@@ -1,0 +1,62 @@
+[
+  {
+    "guid": "dev-news-brief-2026-12-16-0902",
+    "title": "Dev News Brief – 2026-12-16",
+    "pubDate": "Wed, 16 Dec 2026 14:03:38 GMT",
+    "file": "dev-news-brief-2026-12-16-0902.mp3",
+    "size": 749209,
+    "duration": 187,
+    "notes": [
+      {
+        "title": "Introducing Kotlin Long-Term Security Support",
+        "link": "https://blog.jetbrains.com/kotlin/2026/12/introducing-kotlin-long-term-security-support/",
+        "source": "Kotlin Blog"
+      },
+      {
+        "title": "Jaeger Previews AI-Assisted Troubleshooting for OpenTelemetry Traces",
+        "link": "https://www.infoq.com/news/2026/12/jaeger-ai-troubleshooting-otel/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+        "source": "InfoQ"
+      },
+      {
+        "title": "Podcast: Venkat Subramaniam on Accountability And Why Paradigms Still Matter Even When the AI Writes the Code",
+        "link": "https://www.infoq.com/podcasts/paradigms-matter-ai-writes-code/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+        "source": "InfoQ"
+      },
+      {
+        "title": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
+        "link": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/",
+        "source": "Simon Willison"
+      },
+      {
+        "title": "How Kotlin developers are using AI today",
+        "link": "https://blog.jetbrains.com/kotlin/2026/12/how-kotlin-developers-are-using-ai-today/",
+        "source": "Kotlin Blog"
+      },
+      {
+        "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
+        "link": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/",
+        "source": "GitHub Blog – AI & ML"
+      },
+      {
+        "title": "Weekly scheduled AI scans for repositories",
+        "link": "https://blog.github.com/changelog/2026-12-16-code-scanning-automatic-triggers-for-full-repo-ai-scans-public-preview/",
+        "source": "GitHub Changelog"
+      },
+      {
+        "title": "Article: Building Privacy-Aware MCP Servers: An Engineering Runbook",
+        "link": "https://www.infoq.com/articles/privacy-aware-mcp-servers-runbook/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+        "source": "InfoQ"
+      },
+      {
+        "title": "AWS Assurance Automates Audit Evidence Across Accounts and AI Agents",
+        "link": "https://www.infoq.com/news/2026/12/aws-assurance-ga/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+        "source": "InfoQ"
+      },
+      {
+        "title": "Secret scanning adds detectors for Datadog and Siemens",
+        "link": "https://blog.github.com/changelog/2026-12-15-new-secret-scanning-alerts-for-datadog-and-siemens-ga/",
+        "source": "GitHub Changelog"
+      }
+    ]
+  }
+]
