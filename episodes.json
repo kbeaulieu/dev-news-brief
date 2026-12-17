@@ -1,5 +1,65 @@
 [
   {
+    "guid": "dev-news-brief-2026-12-17-0902",
+    "title": "Dev News Brief – 2026-12-17",
+    "pubDate": "Thu, 17 Dec 2026 14:03:35 GMT",
+    "file": "dev-news-brief-2026-12-17-0902.mp3",
+    "size": 738446,
+    "duration": 185,
+    "notes": [
+      {
+        "title": "Rust Anything Automates Incremental Rust Migrations Using Behavioral Recording and Replay",
+        "link": "https://www.infoq.com/news/2026/12/automated-rust-transcoding/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+        "source": "InfoQ"
+      },
+      {
+        "title": "Cisco and OpenAI Launch Shirudo for Runtime Vulnerability Protection",
+        "link": "https://www.infoq.com/news/2026/12/cisco-openai-shirudo/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+        "source": "InfoQ"
+      },
+      {
+        "title": "AI code review misses 75% of hidden vulnerabilities",
+        "link": "https://leaddev.com/technical-direction/ai-code-review-misses-75-of-hidden-vulnerabilities?utm_source=leaddev&utm_medium=RSS",
+        "source": "LeadDev"
+      },
+      {
+        "title": "GitHub Copilot is now generally available in Xcode",
+        "link": "https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga/",
+        "source": "GitHub Changelog"
+      },
+      {
+        "title": "What is data poisoning? How attackers manipulate AI systems",
+        "link": "https://www.thoughtworks.com/insights/blog/data-strategy/what-is-data-poisoning",
+        "source": "Thoughtworks Insights"
+      },
+      {
+        "title": "Assign code scanning alerts to agentic autofix via REST API",
+        "link": "https://blog.github.com/changelog/2026-12-16-assign-code-scanning-alerts-to-agentic-autofix-with-github-rest-api/",
+        "source": "GitHub Changelog"
+      },
+      {
+        "title": "Weight-Space Programming: Can AI Agents Improve Without Training?",
+        "link": "https://www.oreilly.com/radar/weight-space-programming-can-ai-agents-improve-without-training/",
+        "source": "O'Reilly Radar Trends"
+      },
+      {
+        "title": "How to use evals to make GitHub Copilot more effective",
+        "link": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/",
+        "source": "GitHub Blog – AI & ML"
+      },
+      {
+        "title": "Building AI agents with Angie Jones",
+        "link": "https://newsletter.pragmaticengineer.com/p/building-ai-agents-with-angie-jones",
+        "source": "Pragmatic Engineer"
+      },
+      {
+        "title": "MCP Apps in the GitHub Copilot app",
+        "link": "https://blog.github.com/changelog/2026-12-16-mcp-apps-in-ghcp-app-public-preview/",
+        "source": "GitHub Changelog"
+      }
+    ]
+  },
+  {
     "guid": "dev-news-brief-2026-12-16-0902",
     "title": "Dev News Brief – 2026-12-16",
     "pubDate": "Wed, 16 Dec 2026 14:03:38 GMT",
