@@ -1,5 +1,65 @@
 [
   {
+    "guid": "dev-news-brief-2026-12-18-0902",
+    "title": "Dev News Brief – 2026-12-18",
+    "pubDate": "Fri, 18 Dec 2026 14:03:31 GMT",
+    "file": "dev-news-brief-2026-12-18-0902.mp3",
+    "size": 723504,
+    "duration": 181,
+    "notes": [
+      {
+        "title": "JetBrains Academy – December Digest",
+        "link": "https://blog.jetbrains.com/education/2026/12/18/jetbrains-academy-december-2026/",
+        "source": "JetBrains Blog"
+      },
+      {
+        "title": "GitLab Demonstrates Governed Agentic Engineering Across the Software Development Lifecycle",
+        "link": "https://www.infoq.com/news/2026/12/gitlab-agentic-engineering-sdlc/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+        "source": "InfoQ"
+      },
+      {
+        "title": "Article: How Large JSON Payloads and Async Fan-Out Created GC Spikes During Performance Testing",
+        "link": "https://www.infoq.com/articles/large-json-payloads-async-fan-out-gc-spikes/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+        "source": "InfoQ"
+      },
+      {
+        "title": "Quoting Hang Xu",
+        "link": "https://simonwillison.net/2026/Dec/18/hang-xu/",
+        "source": "Simon Willison"
+      },
+      {
+        "title": "List GitHub Code Quality findings with the GitHub MCP server",
+        "link": "https://blog.github.com/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server/",
+        "source": "GitHub Changelog"
+      },
+      {
+        "title": "Running Qwen4-35B-A3B on a 12 GB GPU with full coding quality",
+        "link": "https://blog.jetbrains.com/junie/2026/12/qwen4-35b-junie-local/",
+        "source": "JetBrains Blog"
+      },
+      {
+        "title": "AI Scan adds alerts for weak and classical cryptography",
+        "link": "https://blog.github.com/changelog/2026-12-18-ai-scan-support-for-cryptographic-strength-and-pqc-migration-alerts-public-previ/",
+        "source": "GitHub Changelog"
+      },
+      {
+        "title": "Separate policy for Copilot in GitHub Mobile",
+        "link": "https://blog.github.com/changelog/2026-12-18-standalone-policy-for-copilot-in-github-mobile-ga/",
+        "source": "GitHub Changelog"
+      },
+      {
+        "title": "Grafana Cloud Agent Observability Reaches GA",
+        "link": "https://www.infoq.com/news/2026/12/grafana-ai-agent-observability/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+        "source": "InfoQ"
+      },
+      {
+        "title": "llm-openai-via-codex 0.1a1",
+        "link": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/",
+        "source": "Simon Willison"
+      }
+    ]
+  },
+  {
     "guid": "dev-news-brief-2026-12-17-0902",
     "title": "Dev News Brief – 2026-12-17",
     "pubDate": "Thu, 17 Dec 2026 14:03:35 GMT",
