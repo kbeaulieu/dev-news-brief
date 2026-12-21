@@ -1,5 +1,65 @@
 [
   {
+    "guid": "dev-news-brief-2026-12-21-0902",
+    "title": "Dev News Brief – 2026-12-21",
+    "pubDate": "Mon, 21 Dec 2026 14:03:42 GMT",
+    "file": "dev-news-brief-2026-12-21-0902.mp3",
+    "size": 738969,
+    "duration": 185,
+    "notes": [
+      {
+        "title": "Kotlin Weekly #542",
+        "link": "https://kill-the-newsletter.com/feeds/ulpwc2jo8b1pwywj9qwg/entries/xw60tqsdm4uqpelrwq4ysn9w9b444gm0pgommqds.html",
+        "source": "Kotlin Weekly"
+      },
+      {
+        "title": "Copilot Fusion Optimizes Each Turn of an Agentic Coding Task to Reduce Costs",
+        "link": "https://www.infoq.com/news/2026/12/copilot-fusion-orchestration/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+        "source": "InfoQ"
+      },
+      {
+        "title": "Podcast: System Design in AI Native: Evolving Architectures, Avoiding Drift & Iterating",
+        "link": "https://www.infoq.com/podcasts/evolving-architectures-avoiding-drift-iterating/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+        "source": "InfoQ"
+      },
+      {
+        "title": "Kiro Crew Keeps a Software Factory Stable at 1,000 PRs a Week",
+        "link": "https://www.infoq.com/news/2026/12/kiro-crew-software-factory/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+        "source": "InfoQ"
+      },
+      {
+        "title": "Gemini Helium in GitHub Copilot",
+        "link": "https://blog.github.com/changelog/2026-12-18-gemini-helium-in-github-copilot/",
+        "source": "GitHub Changelog"
+      },
+      {
+        "title": "That App Idea You’ve Been Putting Off?",
+        "link": "https://blog.jetbrains.com/kotlin/2026/12/that-app-idea-you-ve-been-putting-off/",
+        "source": "Kotlin Blog"
+      },
+      {
+        "title": "LinkedIn Uses Database PIN to Preserve Consistency During Live Database Migrations",
+        "link": "https://www.infoq.com/news/2026/12/linkedin-database-pin-migration/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+        "source": "InfoQ"
+      },
+      {
+        "title": "What Can We Do to Stay Human in the Age of AI",
+        "link": "https://www.infoq.com/news/2026/12/human-age-AI-leaders/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+        "source": "InfoQ"
+      },
+      {
+        "title": "Banks are shipping AI code faster than they can test it",
+        "link": "https://leaddev.com/ai/banks-are-shipping-ai-code-faster-than-they-can-test-it?utm_source=leaddev&utm_medium=RSS",
+        "source": "LeadDev"
+      },
+      {
+        "title": "The <datasette-lite> Web Component (Datasette Advent Day 20)",
+        "link": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/",
+        "source": "Simon Willison"
+      }
+    ]
+  },
+  {
     "guid": "dev-news-brief-2026-12-18-0902",
     "title": "Dev News Brief – 2026-12-18",
     "pubDate": "Fri, 18 Dec 2026 14:03:31 GMT",
