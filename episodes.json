@@ -1,5 +1,65 @@
 [
   {
+    "guid": "dev-news-brief-2026-12-23-1612",
+    "title": "Dev News Brief – 2026-12-23",
+    "pubDate": "Wed, 23 Dec 2026 21:13:27 GMT",
+    "file": "dev-news-brief-2026-12-23-1612.mp3",
+    "size": 720370,
+    "duration": 180,
+    "notes": [
+      {
+        "title": "Micronaut Framework 4.10.28 Released!",
+        "link": "https://micronaut.io/2026/12/21/micronaut-framework-4-10-28/",
+        "source": "Micronaut Security"
+      },
+      {
+        "title": "Micronaut Framework 5.2.11 Released!",
+        "link": "https://micronaut.io/2026/12/21/micronaut-framework-5-2-11/",
+        "source": "Micronaut Security"
+      },
+      {
+        "title": "Strands Evals Harness Optimization Improves Agent Success Rates While Reducing Token Usage",
+        "link": "https://www.infoq.com/news/2026/12/strands-harness-optimizer/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+        "source": "InfoQ"
+      },
+      {
+        "title": "Article: AI-Assisted Discovery of Legacy Systems: Recovering Business Context and System Structure in Apache OFBiz",
+        "link": "https://www.infoq.com/articles/ai-legacy-system-discovery-ofbiz/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+        "source": "InfoQ"
+      },
+      {
+        "title": "Inside Honeycomb's Move from Lambda Functions to Managed Instances",
+        "link": "https://www.infoq.com/news/2026/12/honeycomb-lambda-functions/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+        "source": "InfoQ"
+      },
+      {
+        "title": "Chrome 157 Ships HTML-in-Canvas: Letting Live DOM Render inside 2D, WebGL and WebGPU Scenes",
+        "link": "https://www.infoq.com/news/2026/12/chrome-html-in-canvas/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+        "source": "InfoQ"
+      },
+      {
+        "title": "Micronaut Core 5.3.3",
+        "link": "https://github.com/micronaut-projects/micronaut-core/releases/tag/v5.3.3",
+        "source": "Micronaut Core releases"
+      },
+      {
+        "title": "Pinterest Rebuilds Guardian Abuse Platform, Reducing Indexed Data Scale from 20K to 1K Columns",
+        "link": "https://www.infoq.com/news/2026/12/pinterest-guardian-v2-abuse/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+        "source": "InfoQ"
+      },
+      {
+        "title": "Quoting Artificial Analysis",
+        "link": "https://simonwillison.net/2026/Dec/21/artificial-analysis/",
+        "source": "Simon Willison"
+      },
+      {
+        "title": "groundcover Launches Investigations for On-Call Engineers and AI Agents",
+        "link": "https://www.infoq.com/news/2026/12/groundcover-investigations/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+        "source": "InfoQ"
+      }
+    ]
+  },
+  {
     "guid": "dev-news-brief-2026-12-23-0903",
     "title": "Dev News Brief – 2026-12-23",
     "pubDate": "Wed, 23 Dec 2026 14:04:14 GMT",
