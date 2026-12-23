@@ -1,5 +1,65 @@
 [
   {
+    "guid": "dev-news-brief-2026-12-23-0903",
+    "title": "Dev News Brief – 2026-12-23",
+    "pubDate": "Wed, 23 Dec 2026 14:04:14 GMT",
+    "file": "dev-news-brief-2026-12-23-0903.mp3",
+    "size": 696024,
+    "duration": 174,
+    "notes": [
+      {
+        "title": "Anthropic Shifts Claude Code Best Practices From Prompt Tuning to Automated Harness Controls",
+        "link": "https://www.infoq.com/news/2026/12/claude-code-playbook/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+        "source": "InfoQ"
+      },
+      {
+        "title": "Article: Your Evals Are Lying to You: Debugging LLM-as-Judge and RAG Evaluations Before Wrong Answers Ship",
+        "link": "https://www.infoq.com/articles/your-evals-are-lying-to-you-debugging-llm-as-judge-and-rag/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+        "source": "InfoQ"
+      },
+      {
+        "title": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)",
+        "link": "https://simonwillison.net/2026/Dec/22/opentelemetry-traces/",
+        "source": "Simon Willison"
+      },
+      {
+        "title": "Anthropic Scales Code Review with Outcome-Driven Policies, Cutting Reverts by Two-Thirds",
+        "link": "https://www.infoq.com/news/2026/12/ai-code-review/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+        "source": "InfoQ"
+      },
+      {
+        "title": "Quoting Boris Cherny",
+        "link": "https://simonwillison.net/2026/Dec/23/boris-cherny/",
+        "source": "Simon Willison"
+      },
+      {
+        "title": "Inside Gemini's coding comeback 🧠, reverse-engineer any site's API 🛠️, Platformatic's 8x faster S3 client ⚡️",
+        "link": "https://tldr.tech/dev/2026-12-23",
+        "source": "TLDR Web Dev"
+      },
+      {
+        "title": "llm-anthropic 0.32",
+        "link": "https://simonwillison.net/2026/Dec/22/llm-anthropic/",
+        "source": "Simon Willison"
+      },
+      {
+        "title": "What if your data analytics agent can learn in between requests?",
+        "link": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/",
+        "source": "GitHub Blog – AI & ML"
+      },
+      {
+        "title": "Datalore 2026.5: Agentic AI Chats, Data Apps, SharePoint and OneDrive Integration, and More",
+        "link": "https://blog.jetbrains.com/datalore/2026/12/22/datalore-2026-5/",
+        "source": "JetBrains Blog"
+      },
+      {
+        "title": "AI makes engineers look more senior than they are",
+        "link": "https://leaddev.com/ai/ai-makes-engineers-look-more-senior-than-they-are?utm_source=leaddev&utm_medium=RSS",
+        "source": "LeadDev"
+      }
+    ]
+  },
+  {
     "guid": "dev-news-brief-2026-12-21-0902",
     "title": "Dev News Brief – 2026-12-21",
     "pubDate": "Mon, 21 Dec 2026 14:03:42 GMT",
