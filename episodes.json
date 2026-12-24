@@ -1,5 +1,30 @@
 [
   {
+    "guid": "dev-news-brief-2026-12-24-0901",
+    "title": "Dev News Brief – 2026-12-24",
+    "pubDate": "Thu, 24 Dec 2026 14:01:35 GMT",
+    "file": "dev-news-brief-2026-12-24-0901.mp3",
+    "size": 251315,
+    "duration": 63,
+    "notes": [
+      {
+        "title": "Article: InfoQ Software Architecture and Design Trends Report - 2026",
+        "link": "https://www.infoq.com/articles/architecture-trends-2026/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+        "source": "InfoQ"
+      },
+      {
+        "title": "QCon AI NY 2026: From One Agent to a Software Factory: Scaling AI Coding Agents Across Your Org",
+        "link": "https://www.infoq.com/news/2026/12/databricks-software-factory/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+        "source": "InfoQ"
+      },
+      {
+        "title": "Testing AI Systems: Same Techniques on a Different Landscape",
+        "link": "https://www.infoq.com/news/2026/12/testing-AI-systems/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+        "source": "InfoQ"
+      }
+    ]
+  },
+  {
     "guid": "dev-news-brief-2026-12-23-1612",
     "title": "Dev News Brief – 2026-12-23",
     "pubDate": "Wed, 23 Dec 2026 21:13:27 GMT",
