@@ -16,7 +16,16 @@
       <title>Dev News Brief</title>
       <link>https://kbeaulieu.github.io/dev-news-brief/</link>
     </image>
-    <lastBuildDate>Thu, 24 Dec 2026 14:01:35 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 16:34:13 GMT</lastBuildDate>
+    <item>
+      <title>Dev News Brief – 2026-12-30</title>
+      <description><![CDATA[<p>Today's stories:</p><ul><li><a href="https://github.com/JetBrains/kotlin/releases/tag/build-2.5.10-RC-443">build-2.5.10-RC-443</a> (Kotlin releases)</li><li><a href="https://blog.pragmaticengineer.com/how-is-ai-changing-the-way-we-build-software-essays-from-software-engineers/">How is AI changing the way we build software? Essays from software engineers</a> (Pragmatic Engineer Blog (free posts))</li><li><a href="https://simonwillison.net/2026/Dec/30/amos-wenger/">Quoting Amos Wenger</a> (Simon Willison)</li><li><a href="https://www.infoq.com/news/2026/12/future-engineering-org/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global">QCon AI New York 2026: The Future of the Engineering Org</a> (InfoQ)</li><li><a href="https://blog.pragmaticengineer.com/github-alternatives-for-the-ai-era/">GitHub alternatives for the &quot;AI era&quot;</a> (Pragmatic Engineer Blog (free posts))</li></ul><p>Voice by ElevenLabs.</p>]]></description>
+      <pubDate>Wed, 30 Dec 2026 16:34:13 GMT</pubDate>
+      <guid isPermaLink="false">dev-news-brief-2026-12-30-1102</guid>
+      <enclosure url="https://kbeaulieu.github.io/dev-news-brief/episodes/dev-news-brief-2026-12-30-1102.mp3" length="393630" type="audio/mpeg"/>
+      <itunes:duration>98</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Dev News Brief – 2026-12-24</title>
       <description><![CDATA[<p>Today's stories:</p><ul><li><a href="https://www.infoq.com/articles/architecture-trends-2026/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global">Article: InfoQ Software Architecture and Design Trends Report - 2026</a> (InfoQ)</li><li><a href="https://www.infoq.com/news/2026/12/databricks-software-factory/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global">QCon AI NY 2026: From One Agent to a Software Factory: Scaling AI Coding Agents Across Your Org</a> (InfoQ)</li><li><a href="https://www.infoq.com/news/2026/12/testing-AI-systems/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global">Testing AI Systems: Same Techniques on a Different Landscape</a> (InfoQ)</li></ul><p>Voice by ElevenLabs.</p>]]></description>
