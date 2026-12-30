@@ -1,5 +1,40 @@
 [
   {
+    "guid": "dev-news-brief-2026-12-30-1102",
+    "title": "Dev News Brief – 2026-12-30",
+    "pubDate": "Wed, 30 Dec 2026 16:34:13 GMT",
+    "file": "dev-news-brief-2026-12-30-1102.mp3",
+    "size": 393630,
+    "duration": 98,
+    "notes": [
+      {
+        "title": "build-2.5.10-RC-443",
+        "link": "https://github.com/JetBrains/kotlin/releases/tag/build-2.5.10-RC-443",
+        "source": "Kotlin releases"
+      },
+      {
+        "title": "How is AI changing the way we build software? Essays from software engineers",
+        "link": "https://blog.pragmaticengineer.com/how-is-ai-changing-the-way-we-build-software-essays-from-software-engineers/",
+        "source": "Pragmatic Engineer Blog (free posts)"
+      },
+      {
+        "title": "Quoting Amos Wenger",
+        "link": "https://simonwillison.net/2026/Dec/30/amos-wenger/",
+        "source": "Simon Willison"
+      },
+      {
+        "title": "QCon AI New York 2026: The Future of the Engineering Org",
+        "link": "https://www.infoq.com/news/2026/12/future-engineering-org/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+        "source": "InfoQ"
+      },
+      {
+        "title": "GitHub alternatives for the \"AI era\"",
+        "link": "https://blog.pragmaticengineer.com/github-alternatives-for-the-ai-era/",
+        "source": "Pragmatic Engineer Blog (free posts)"
+      }
+    ]
+  },
+  {
     "guid": "dev-news-brief-2026-12-24-0901",
     "title": "Dev News Brief – 2026-12-24",
     "pubDate": "Thu, 24 Dec 2026 14:01:35 GMT",
